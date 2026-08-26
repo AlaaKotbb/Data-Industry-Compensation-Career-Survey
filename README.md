@@ -22,7 +22,8 @@ This project analyzes survey data collected from data professionals across multi
 3. **Dashboard (Power BI)** — built an interactive dashboard to visualize salary trends and entry-barrier patterns for easy exploration.
 
 ## 🖼️ Dashboard Preview
-*(Add a screenshot of your Power BI dashboard here)*
+<img width="1427" height="806" alt="image" src="https://github.com/user-attachments/assets/9c1b7b77-a786-42fc-8641-51e230e28f1d" />
+
 
 ```
 assets/dashboard_preview.png
